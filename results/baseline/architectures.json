@@ -1,0 +1,1033 @@
+{
+  "model": "qwen2.5:7b-instruct",
+  "summary": {
+    "planner": {
+      "tasks": 42,
+      "success": 9,
+      "mean_steps": 6.19,
+      "mean_replans": 2.48
+    },
+    "react": {
+      "tasks": 42,
+      "success": 2,
+      "mean_steps": 15.93,
+      "mean_replans": 1.45
+    },
+    "tool": {
+      "tasks": 42,
+      "success": 15,
+      "mean_steps": 7.55,
+      "mean_replans": 2.4
+    }
+  },
+  "rows": [
+    {
+      "task": "box-apple-box",
+      "mode": "planner",
+      "success": true,
+      "steps": 7,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-apple-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 5,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "box-apple-drawer",
+      "mode": "planner",
+      "success": false,
+      "steps": 9,
+      "replans": 3,
+      "failure": "already holding apple"
+    },
+    {
+      "task": "box-book-box",
+      "mode": "planner",
+      "success": true,
+      "steps": 3,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "box-book-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "cabinet is already open"
+    },
+    {
+      "task": "box-book-drawer",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "book is not here"
+    },
+    {
+      "task": "box-book-fridge",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "book is not here"
+    },
+    {
+      "task": "box-coin-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "cabinet is already open"
+    },
+    {
+      "task": "box-coin-drawer",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-coin-fridge",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "coin is not here"
+    },
+    {
+      "task": "box-key-box",
+      "mode": "planner",
+      "success": false,
+      "steps": 0,
+      "replans": 3,
+      "failure": "bad subgoal: open box hall"
+    },
+    {
+      "task": "box-key-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "cabinet is already open"
+    },
+    {
+      "task": "box-key-fridge",
+      "mode": "planner",
+      "success": false,
+      "steps": 5,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-milk-box",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "already holding milk"
+    },
+    {
+      "task": "box-milk-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "no door from kitchen to bedroom"
+    },
+    {
+      "task": "box-milk-drawer",
+      "mode": "planner",
+      "success": true,
+      "steps": 6,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "box-milk-fridge",
+      "mode": "planner",
+      "success": true,
+      "steps": 4,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "box-plate-box",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-plate-cabinet",
+      "mode": "planner",
+      "success": false,
+      "steps": 4,
+      "replans": 3,
+      "failure": "bad subgoal: look in hall"
+    },
+    {
+      "task": "box-plate-drawer",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-plate-fridge",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-tea-box",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "tea is not here"
+    },
+    {
+      "task": "box-tea-drawer",
+      "mode": "planner",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-tea-fridge",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "tea is not here"
+    },
+    {
+      "task": "room-apple-bedroom",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "cabinet is already open"
+    },
+    {
+      "task": "room-apple-hall",
+      "mode": "planner",
+      "success": true,
+      "steps": 6,
+      "replans": 1,
+      "failure": null
+    },
+    {
+      "task": "room-apple-kitchen",
+      "mode": "planner",
+      "success": true,
+      "steps": 4,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-book-bedroom",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "box is not here"
+    },
+    {
+      "task": "room-book-kitchen",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "goal not reached"
+    },
+    {
+      "task": "room-coin-bedroom",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "cabinet is already open"
+    },
+    {
+      "task": "room-coin-hall",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-coin-kitchen",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-key-bedroom",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "box is not here"
+    },
+    {
+      "task": "room-key-hall",
+      "mode": "planner",
+      "success": false,
+      "steps": 5,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "room-key-kitchen",
+      "mode": "planner",
+      "success": true,
+      "steps": 7,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "room-milk-bedroom",
+      "mode": "planner",
+      "success": false,
+      "steps": 4,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "room-milk-hall",
+      "mode": "planner",
+      "success": true,
+      "steps": 5,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-plate-hall",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-plate-kitchen",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-tea-bedroom",
+      "mode": "planner",
+      "success": true,
+      "steps": 4,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-tea-hall",
+      "mode": "planner",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-tea-kitchen",
+      "mode": "planner",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-apple-box",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-apple-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "no door from kitchen to bedroom"
+    },
+    {
+      "task": "box-apple-drawer",
+      "mode": "react",
+      "success": true,
+      "steps": 8,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "box-book-box",
+      "mode": "react",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "not holding book"
+    },
+    {
+      "task": "box-book-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "box-book-drawer",
+      "mode": "react",
+      "success": false,
+      "steps": 13,
+      "replans": 3,
+      "failure": "not holding book"
+    },
+    {
+      "task": "box-book-fridge",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-coin-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 9,
+      "replans": 3,
+      "failure": "no door from kitchen to bedroom"
+    },
+    {
+      "task": "box-coin-drawer",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 1,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-coin-fridge",
+      "mode": "react",
+      "success": false,
+      "steps": 11,
+      "replans": 3,
+      "failure": "not holding coin"
+    },
+    {
+      "task": "box-key-box",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-key-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "box-key-fridge",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "not holding key"
+    },
+    {
+      "task": "box-milk-box",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-milk-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "no door from kitchen to bedroom"
+    },
+    {
+      "task": "box-milk-drawer",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "not holding milk"
+    },
+    {
+      "task": "box-milk-fridge",
+      "mode": "react",
+      "success": true,
+      "steps": 6,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "box-plate-box",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-plate-cabinet",
+      "mode": "react",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "no door from bedroom to kitchen"
+    },
+    {
+      "task": "box-plate-drawer",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "not holding plate"
+    },
+    {
+      "task": "box-plate-fridge",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-tea-box",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-tea-drawer",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "not holding tea"
+    },
+    {
+      "task": "box-tea-fridge",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-apple-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-apple-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 11,
+      "replans": 3,
+      "failure": "already holding coin"
+    },
+    {
+      "task": "room-apple-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-book-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "not holding book"
+    },
+    {
+      "task": "room-book-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "not holding book"
+    },
+    {
+      "task": "room-coin-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-coin-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 4,
+      "replans": 3,
+      "failure": "box is not here"
+    },
+    {
+      "task": "room-coin-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-key-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-key-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "box is not here"
+    },
+    {
+      "task": "room-key-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-milk-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-milk-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-plate-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 9,
+      "replans": 3,
+      "failure": "already holding coin"
+    },
+    {
+      "task": "room-plate-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-tea-bedroom",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "room-tea-hall",
+      "mode": "react",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "not holding tea"
+    },
+    {
+      "task": "room-tea-kitchen",
+      "mode": "react",
+      "success": false,
+      "steps": 24,
+      "replans": 0,
+      "failure": "step limit"
+    },
+    {
+      "task": "box-apple-box",
+      "mode": "tool",
+      "success": true,
+      "steps": 10,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-apple-cabinet",
+      "mode": "tool",
+      "success": false,
+      "steps": 9,
+      "replans": 3,
+      "failure": "not holding "
+    },
+    {
+      "task": "box-apple-drawer",
+      "mode": "tool",
+      "success": true,
+      "steps": 8,
+      "replans": 1,
+      "failure": null
+    },
+    {
+      "task": "box-book-box",
+      "mode": "tool",
+      "success": true,
+      "steps": 10,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-book-cabinet",
+      "mode": "tool",
+      "success": true,
+      "steps": 7,
+      "replans": 1,
+      "failure": null
+    },
+    {
+      "task": "box-book-drawer",
+      "mode": "tool",
+      "success": true,
+      "steps": 9,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-book-fridge",
+      "mode": "tool",
+      "success": false,
+      "steps": 9,
+      "replans": 3,
+      "failure": "already holding book"
+    },
+    {
+      "task": "box-coin-cabinet",
+      "mode": "tool",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "cabinet is closed"
+    },
+    {
+      "task": "box-coin-drawer",
+      "mode": "tool",
+      "success": true,
+      "steps": 10,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-coin-fridge",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-key-box",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "key is not here"
+    },
+    {
+      "task": "box-key-cabinet",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "key is not here"
+    },
+    {
+      "task": "box-key-fridge",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "box-milk-box",
+      "mode": "tool",
+      "success": true,
+      "steps": 10,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-milk-cabinet",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "already holding milk"
+    },
+    {
+      "task": "box-milk-drawer",
+      "mode": "tool",
+      "success": false,
+      "steps": 10,
+      "replans": 3,
+      "failure": "already holding milk"
+    },
+    {
+      "task": "box-milk-fridge",
+      "mode": "tool",
+      "success": true,
+      "steps": 7,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "box-plate-box",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-plate-cabinet",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-plate-drawer",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-plate-fridge",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "box-tea-box",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "tea is not here"
+    },
+    {
+      "task": "box-tea-drawer",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "tea is not here"
+    },
+    {
+      "task": "box-tea-fridge",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "tea is not here"
+    },
+    {
+      "task": "room-apple-bedroom",
+      "mode": "tool",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "apple is not here"
+    },
+    {
+      "task": "room-apple-hall",
+      "mode": "tool",
+      "success": true,
+      "steps": 5,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-apple-kitchen",
+      "mode": "tool",
+      "success": true,
+      "steps": 4,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-book-bedroom",
+      "mode": "tool",
+      "success": true,
+      "steps": 7,
+      "replans": 1,
+      "failure": null
+    },
+    {
+      "task": "room-book-kitchen",
+      "mode": "tool",
+      "success": true,
+      "steps": 7,
+      "replans": 1,
+      "failure": null
+    },
+    {
+      "task": "room-coin-bedroom",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "goal not reached"
+    },
+    {
+      "task": "room-coin-hall",
+      "mode": "tool",
+      "success": true,
+      "steps": 6,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "room-coin-kitchen",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "box is not in the kitchen"
+    },
+    {
+      "task": "room-key-bedroom",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "key is not here"
+    },
+    {
+      "task": "room-key-hall",
+      "mode": "tool",
+      "success": false,
+      "steps": 6,
+      "replans": 3,
+      "failure": "key is not here"
+    },
+    {
+      "task": "room-key-kitchen",
+      "mode": "tool",
+      "success": true,
+      "steps": 8,
+      "replans": 2,
+      "failure": null
+    },
+    {
+      "task": "room-milk-bedroom",
+      "mode": "tool",
+      "success": false,
+      "steps": 8,
+      "replans": 3,
+      "failure": "already holding milk"
+    },
+    {
+      "task": "room-milk-hall",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "already holding milk"
+    },
+    {
+      "task": "room-plate-hall",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    },
+    {
+      "task": "room-plate-kitchen",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "plate is not here"
+    },
+    {
+      "task": "room-tea-bedroom",
+      "mode": "tool",
+      "success": true,
+      "steps": 4,
+      "replans": 0,
+      "failure": null
+    },
+    {
+      "task": "room-tea-hall",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "box is not here"
+    },
+    {
+      "task": "room-tea-kitchen",
+      "mode": "tool",
+      "success": false,
+      "steps": 7,
+      "replans": 3,
+      "failure": "fridge is already open"
+    }
+  ]
+}

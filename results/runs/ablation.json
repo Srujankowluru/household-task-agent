@@ -1,0 +1,55 @@
+{
+  "model": "qwen2.5:7b-instruct",
+  "temperature": 0,
+  "prompts": "unchanged from the original three system prompts",
+  "tasks": 42,
+  "counting": "replans is the number of recovery plans started, at most max_replans",
+  "baseline_commit": "28f86ebf4a29b3b49f24b23b60eb0a842f4e38f3",
+  "commit": "28f86ebf4a29b3b49f24b23b60eb0a842f4e38f3",
+  "date": "2026-12-05T12:44:50.891602+00:00",
+  "summary": {
+    "planner|open|replans=2": {
+      "tasks": 42,
+      "success": 9,
+      "mean_steps": 6.29,
+      "mean_replans": 1.74
+    },
+    "planner|observe|replans=2": {
+      "tasks": 42,
+      "success": 15,
+      "mean_steps": 6.4,
+      "mean_replans": 1.64
+    },
+    "planner|open|replans=0": {
+      "tasks": 42,
+      "success": 5,
+      "mean_steps": 2.71,
+      "mean_replans": 0.0
+    },
+    "tool|open|replans=2": {
+      "tasks": 42,
+      "success": 16,
+      "mean_steps": 7.55,
+      "mean_replans": 1.76
+    },
+    "tool|observe|replans=2": {
+      "tasks": 42,
+      "success": 18,
+      "mean_steps": 7.48,
+      "mean_replans": 1.64
+    },
+    "tool|open|replans=0": {
+      "tasks": 42,
+      "success": 3,
+      "mean_steps": 3.26,
+      "mean_replans": 0.0
+    },
+    "react|open|replans=2": {
+      "tasks": 42,
+      "success": 3,
+      "mean_steps": 16.6,
+      "mean_replans": 0.93
+    }
+  },
+  "note": "This file is a new run. It does not replace results/baseline/architectures.json."
+}

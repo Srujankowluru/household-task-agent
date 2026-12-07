@@ -1,0 +1,146 @@
+planner  state   box-apple-box            ok   steps=12 replans=1
+planner  state   box-apple-cabinet        fail steps=9 replans=2
+planner  state   box-apple-drawer         ok   steps=13 replans=2
+planner  state   box-book-box             ok   steps=3 replans=0
+planner  state   box-book-cabinet         ok   steps=6 replans=1
+planner  state   box-book-drawer          ok   steps=4 replans=1
+planner  state   box-book-fridge          ok   steps=5 replans=0
+planner  state   box-coin-cabinet         ok   steps=5 replans=0
+planner  state   box-coin-drawer          ok   steps=5 replans=0
+planner  state   box-coin-fridge          fail steps=21 replans=2
+planner  state   box-key-box              fail steps=15 replans=2
+planner  state   box-key-cabinet          fail steps=13 replans=2
+planner  state   box-key-fridge           ok   steps=7 replans=0
+planner  state   box-milk-box             ok   steps=8 replans=0
+planner  state   box-milk-cabinet         fail steps=7 replans=2
+planner  state   box-milk-drawer          ok   steps=4 replans=0
+planner  state   box-milk-fridge          ok   steps=4 replans=0
+planner  state   box-plate-box            fail steps=7 replans=2
+planner  state   box-plate-cabinet        fail steps=11 replans=2
+planner  state   box-plate-drawer         fail steps=19 replans=2
+planner  state   box-plate-fridge         fail steps=24 replans=2
+planner  state   box-tea-box              fail steps=9 replans=2
+planner  state   box-tea-drawer           fail steps=22 replans=2
+planner  state   box-tea-fridge           fail steps=17 replans=2
+planner  state   room-apple-bedroom       fail steps=8 replans=2
+planner  state   room-apple-hall          fail steps=9 replans=2
+planner  state   room-apple-kitchen       ok   steps=5 replans=0
+planner  state   room-book-bedroom        ok   steps=4 replans=0
+planner  state   room-book-kitchen        ok   steps=4 replans=0
+planner  state   room-coin-bedroom        fail steps=8 replans=2
+planner  state   room-coin-hall           ok   steps=3 replans=0
+planner  state   room-coin-kitchen        fail steps=13 replans=2
+planner  state   room-key-bedroom         fail steps=8 replans=2
+planner  state   room-key-hall            fail steps=13 replans=2
+planner  state   room-key-kitchen         fail steps=8 replans=2
+planner  state   room-milk-bedroom        fail steps=6 replans=2
+planner  state   room-milk-hall           ok   steps=6 replans=0
+planner  state   room-plate-hall          fail steps=9 replans=2
+planner  state   room-plate-kitchen       fail steps=13 replans=2
+planner  state   room-tea-bedroom         fail steps=8 replans=2
+planner  state   room-tea-hall            fail steps=8 replans=2
+planner  state   room-tea-kitchen         fail steps=8 replans=2
+react    state   box-apple-box            fail steps=8 replans=2
+react    state   box-apple-cabinet        fail steps=7 replans=2
+react    state   box-apple-drawer         ok   steps=8 replans=0
+react    state   box-book-box             ok   steps=4 replans=0
+react    state   box-book-cabinet         fail steps=10 replans=2
+react    state   box-book-drawer          fail steps=15 replans=2
+react    state   box-book-fridge          fail steps=24 replans=1
+react    state   box-coin-cabinet         fail steps=7 replans=2
+react    state   box-coin-drawer          fail steps=13 replans=2
+react    state   box-coin-fridge          fail steps=24 replans=1
+react    state   box-key-box              fail steps=24 replans=1
+react    state   box-key-cabinet          fail steps=6 replans=2
+react    state   box-key-fridge           ok   steps=8 replans=0
+react    state   box-milk-box             fail steps=7 replans=2
+react    state   box-milk-cabinet         fail steps=7 replans=2
+react    state   box-milk-drawer          ok   steps=7 replans=0
+react    state   box-milk-fridge          ok   steps=6 replans=0
+react    state   box-plate-box            fail steps=24 replans=0
+react    state   box-plate-cabinet        fail steps=14 replans=2
+react    state   box-plate-drawer         fail steps=12 replans=2
+react    state   box-plate-fridge         fail steps=16 replans=2
+react    state   box-tea-box              fail steps=8 replans=2
+react    state   box-tea-drawer           fail steps=11 replans=2
+react    state   box-tea-fridge           fail steps=24 replans=1
+react    state   room-apple-bedroom       fail steps=6 replans=2
+react    state   room-apple-hall          fail steps=24 replans=0
+react    state   room-apple-kitchen       fail steps=6 replans=2
+react    state   room-book-bedroom        fail steps=6 replans=2
+react    state   room-book-kitchen        fail steps=6 replans=2
+react    state   room-coin-bedroom        fail steps=6 replans=2
+react    state   room-coin-hall           ok   steps=4 replans=0
+react    state   room-coin-kitchen        fail steps=6 replans=2
+react    state   room-key-bedroom         fail steps=6 replans=2
+react    state   room-key-hall            fail steps=24 replans=0
+react    state   room-key-kitchen         fail steps=6 replans=2
+react    state   room-milk-bedroom        fail steps=6 replans=2
+react    state   room-milk-hall           fail steps=9 replans=2
+react    state   room-plate-hall          fail steps=24 replans=1
+react    state   room-plate-kitchen       fail steps=6 replans=2
+react    state   room-tea-bedroom         fail steps=6 replans=2
+react    state   room-tea-hall            fail steps=7 replans=2
+react    state   room-tea-kitchen         fail steps=6 replans=2
+tool     state   box-apple-box            fail steps=11 replans=2
+tool     state   box-apple-cabinet        ok   steps=9 replans=0
+tool     state   box-apple-drawer         ok   steps=8 replans=0
+tool     state   box-book-box             ok   steps=3 replans=0
+tool     state   box-book-cabinet         ok   steps=4 replans=0
+tool     state   box-book-drawer          ok   steps=10 replans=0
+tool     state   box-book-fridge          ok   steps=8 replans=0
+tool     state   box-coin-cabinet         fail steps=10 replans=2
+tool     state   box-coin-drawer          fail steps=17 replans=2
+tool     state   box-coin-fridge          fail steps=13 replans=2
+tool     state   box-key-box              fail steps=11 replans=2
+tool     state   box-key-cabinet          fail steps=17 replans=2
+tool     state   box-key-fridge           ok   steps=8 replans=1
+tool     state   box-milk-box             fail steps=11 replans=2
+tool     state   box-milk-cabinet         ok   steps=9 replans=0
+tool     state   box-milk-drawer          ok   steps=11 replans=0
+tool     state   box-milk-fridge          ok   steps=7 replans=1
+tool     state   box-plate-box            fail steps=11 replans=2
+tool     state   box-plate-cabinet        fail steps=13 replans=2
+tool     state   box-plate-drawer         fail steps=24 replans=2
+tool     state   box-plate-fridge         fail steps=17 replans=2
+tool     state   box-tea-box              fail steps=11 replans=2
+tool     state   box-tea-drawer           fail steps=24 replans=1
+tool     state   box-tea-fridge           fail steps=24 replans=2
+tool     state   room-apple-bedroom       fail steps=8 replans=2
+tool     state   room-apple-hall          fail steps=23 replans=2
+tool     state   room-apple-kitchen       fail steps=8 replans=2
+tool     state   room-book-bedroom        ok   steps=6 replans=0
+tool     state   room-book-kitchen        ok   steps=6 replans=0
+tool     state   room-coin-bedroom        fail steps=8 replans=2
+tool     state   room-coin-hall           ok   steps=4 replans=1
+tool     state   room-coin-kitchen        fail steps=8 replans=2
+tool     state   room-key-bedroom         fail steps=8 replans=2
+tool     state   room-key-hall            fail steps=24 replans=2
+tool     state   room-key-kitchen         fail steps=8 replans=2
+tool     state   room-milk-bedroom        fail steps=12 replans=2
+tool     state   room-milk-hall           ok   steps=8 replans=1
+tool     state   room-plate-hall          fail steps=19 replans=2
+tool     state   room-plate-kitchen       fail steps=8 replans=2
+tool     state   room-tea-bedroom         fail steps=8 replans=2
+tool     state   room-tea-hall            fail steps=24 replans=1
+tool     state   room-tea-kitchen         fail steps=8 replans=2
+{
+  "planner": {
+    "tasks": 42,
+    "success": 17,
+    "mean_steps": 9.31,
+    "mean_replans": 1.31
+  },
+  "react": {
+    "tasks": 42,
+    "success": 6,
+    "mean_steps": 10.9,
+    "mean_replans": 1.45
+  },
+  "tool": {
+    "tasks": 42,
+    "success": 14,
+    "mean_steps": 11.64,
+    "mean_replans": 1.38
+  }
+}

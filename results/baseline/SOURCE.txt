@@ -1,0 +1,6 @@
+commit 28f86ebf4a29b3b49f24b23b60eb0a842f4e38f3
+sha256 c2ed43f0226764bc1fde6329fe5507e75b0e2f138f373d04463c008532724507
+source results/architectures.json
+copied 2026-12-05 before any Phase 2 code change
+byte-identical to the committed baseline
+do not overwrite

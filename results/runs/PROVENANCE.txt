@@ -1,0 +1,28 @@
+ablation.json and ablation.jsonl
+date 2026-12-05T12:44:50.891602+00:00
+model qwen2.5:7b-instruct
+temperature 0
+prompts unchanged from the original three system prompts
+
+The JSON fields commit and baseline_commit are both
+28f86ebf4a29b3b49f24b23b60eb0a842f4e38f3.
+That hash is the git HEAD when the process started.
+It is not the tree that produced the observation-aware rows.
+
+At launch, typed tool checks and observation gating were uncommitted
+edits on top of 28f86eb. Those edits were committed afterwards as
+a05eddc (Add typed tool checks and observation gating without
+replacing the baseline scores). a05eddc is also the commit that
+added these result files. Checking out 28f86eb does not reproduce
+the observe conditions.
+
+Do not treat either hash as a guarantee that a re-run will match.
+Ollama at temperature 0 was not deterministic across the frozen
+baseline and this later open-loop: tool success is 15/42 in
+results/baseline/architectures.json and 16/42 in the open-loop
+row of this file. The observation comparison that this file can
+support is planner 9 versus 15, and tool 16 versus 18, same run.
+
+The frozen baseline remains results/baseline/architectures.json,
+sha256 c2ed43f0226764bc1fde6329fe5507e75b0e2f138f373d04463c008532724507,
+from commit 28f86eb. This file does not replace it.

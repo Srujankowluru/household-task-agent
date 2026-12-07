@@ -1,0 +1,182 @@
+{
+  "note": "These traces use a scripted model. They are not Qwen scores.",
+  "success": {
+    "task": "box-book-box",
+    "mode": "tool",
+    "feedback": "open",
+    "success": true,
+    "steps": 3,
+    "replans": 0,
+    "failure": null,
+    "trace": [
+      {
+        "tool": "open",
+        "args": {
+          "name": "box"
+        },
+        "ok": true,
+        "observation": "box is open: coin."
+      },
+      {
+        "tool": "take",
+        "args": {
+          "item": "book"
+        },
+        "ok": true,
+        "observation": "took book"
+      },
+      {
+        "tool": "put",
+        "args": {
+          "item": "book",
+          "target": "box",
+          "room": null
+        },
+        "ok": true,
+        "observation": "put book in box"
+      }
+    ]
+  },
+  "recovery": {
+    "task": "box-book-box",
+    "mode": "react",
+    "feedback": "open",
+    "success": true,
+    "steps": 4,
+    "replans": 1,
+    "failure": null,
+    "trace": [
+      {
+        "tool": "take",
+        "args": {
+          "item": "missing"
+        },
+        "ok": false,
+        "observation": "missing is not here"
+      },
+      {
+        "tool": "open",
+        "args": {
+          "name": "box"
+        },
+        "ok": true,
+        "observation": "box is open: coin."
+      },
+      {
+        "tool": "take",
+        "args": {
+          "item": "book"
+        },
+        "ok": true,
+        "observation": "took book"
+      },
+      {
+        "tool": "put",
+        "args": {
+          "item": "book",
+          "target": "box",
+          "room": null
+        },
+        "ok": true,
+        "observation": "put book in box"
+      }
+    ]
+  },
+  "observe_skips_second_open": {
+    "task": "room-apple-hall",
+    "mode": "tool",
+    "feedback": "observe",
+    "success": true,
+    "steps": 6,
+    "replans": 0,
+    "failure": null,
+    "trace": [
+      {
+        "tool": "go",
+        "args": {
+          "room": "kitchen"
+        },
+        "ok": true,
+        "observation": "You are in the kitchen. Floor: milk. fridge (closed). drawer (closed). Doors to: hall. Holding: nothing."
+      },
+      {
+        "tool": "open",
+        "args": {
+          "name": "fridge"
+        },
+        "ok": true,
+        "observation": "fridge is open: apple."
+      },
+      {
+        "tool": "open",
+        "args": {
+          "name": "fridge"
+        },
+        "ok": true,
+        "observation": "skipped: fridge is already open. You are in the kitchen. Floor: milk. fridge (open): apple. drawer (closed). Doors to: hall. Holding: nothing.",
+        "skipped": true
+      },
+      {
+        "tool": "take",
+        "args": {
+          "item": "apple"
+        },
+        "ok": true,
+        "observation": "took apple from fridge"
+      },
+      {
+        "tool": "go",
+        "args": {
+          "room": "hall"
+        },
+        "ok": true,
+        "observation": "You are in the hall. Floor: book. box (closed). Doors to: kitchen, bedroom. Holding: apple."
+      },
+      {
+        "tool": "put",
+        "args": {
+          "item": "apple",
+          "target": "floor",
+          "room": null
+        },
+        "ok": true,
+        "observation": "put apple on the hall floor"
+      }
+    ]
+  },
+  "open_loop_fails_second_open": {
+    "task": "room-apple-hall",
+    "mode": "tool",
+    "feedback": "open",
+    "success": false,
+    "steps": 3,
+    "replans": 0,
+    "failure": "fridge is already open",
+    "trace": [
+      {
+        "tool": "go",
+        "args": {
+          "room": "kitchen"
+        },
+        "ok": true,
+        "observation": "You are in the kitchen. Floor: milk. fridge (closed). drawer (closed). Doors to: hall. Holding: nothing."
+      },
+      {
+        "tool": "open",
+        "args": {
+          "name": "fridge"
+        },
+        "ok": true,
+        "observation": "fridge is open: apple."
+      },
+      {
+        "tool": "open",
+        "args": {
+          "name": "fridge"
+        },
+        "ok": false,
+        "observation": "fridge is already open"
+      }
+    ]
+  }
+}
