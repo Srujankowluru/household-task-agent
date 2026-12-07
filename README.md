@@ -1,5 +1,7 @@
 # Household task agent
 
+![Tests](https://github.com/Srujankowluru/household-task-agent/actions/workflows/tests.yml/badge.svg)
+
 <p align="center">
   <strong>Planning, tool use, observation and recovery in a small text household world</strong><br/>
   <em>Three agent architectures · 42 reachable tasks · Qwen2.5 7B Instruct</em>
