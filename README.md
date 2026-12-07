@@ -1,5 +1,55 @@
 # Household task agent
 
+<p align="center">
+  <strong>Planning, tool use, observation and recovery in a small text household world</strong><br/>
+  <em>Three agent architectures · 42 reachable tasks · Qwen2.5 7B Instruct</em>
+</p>
+
+![Latest household-agent run](docs/figures/architectures.png)
+
+## Interview snapshot
+
+The latest measured run completed **63/126 architecture-episodes**: planner **21/42**, tool-level **17/42**, and ReAct **25/42**. These are three repeated evaluations over the same 42-task set, not 126 unique tasks. The frozen first run is retained separately.
+
+| Architecture | Frozen baseline | Latest V2.4 | Change |
+| --- | ---: | ---: | ---: |
+| Tool-level | 15/42 (35.7%) | 17/42 (40.5%) | +2 |
+| Planner | 9/42 (21.4%) | 21/42 (50.0%) | +12 |
+| ReAct | 2/42 (4.8%) | 25/42 (59.5%) | +23 |
+| **Combined episodes** | **26/126** | **63/126** | **+37** |
+
+*The baseline and latest V2.4 are separate runs. The V2.4 result uses the same model family and task set, with later state feedback and exploration-recovery logic. See [the complete run analysis](analysis/v2_4_exploration_recovery.md) before interpreting the comparison.*
+
+## System flow
+
+```mermaid
+flowchart TD
+  A[Household task] --> B[Retrieve skill notes]
+  B --> C[Choose architecture]
+  C --> D[Model proposes plan or action]
+  D --> E[Validate tool and arguments]
+  E --> F{World-state check}
+  F -->|Already true| G[Skip redundant action]
+  F -->|Would fail| H[Return observation and recover]
+  F -->|Legal action| I[Apply action to world]
+  I --> J{Goal satisfied?}
+  J -->|Yes| K[Success]
+  J -->|No| L{Recovery budget left?}
+  L -->|Yes| D
+  L -->|No| M[Stop]
+  G --> D
+  H --> L
+```
+
+## Results and navigation
+
+- [Results, ablations and run-by-run comparisons](docs/results.md)
+- [Latest V2.4 exploration-recovery analysis](analysis/v2_4_exploration_recovery.md)
+- [Failure analysis](analysis/failure_analysis.md)
+- [Source code and tests](src/)
+
+# Household task agent
+
 **Cite these numbers.** Best measured run, 6 December 2026, Qwen2.5 7B Instruct, temperature 0: planner 21/42, tool 17/42, ReAct 25/42, which is 63 of 126 episodes. File: `results/runs/v2/state-exploration-recovery.json`. The frozen first run stays tool 15/42, planner 9/42, ReAct 2/42. These are repeated trials of 42 tasks, not 63 unique tasks. This is a text household. It does not control a robot.
 
 ![First saved run beside the best later run](docs/figures/architectures.png)
